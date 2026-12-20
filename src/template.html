@@ -1,0 +1,424 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Navachakra • Community recycling</title>
+<style>
+@font-face{font-family:J;src:url(data:font/woff2;base64,FONTDATA);font-weight:100 900}
+*{box-sizing:border-box}body{margin:0;background:#f7f9f7;color:#152f29;font:500 14px J,Arial;--g:#007459;--line:#e1e8e3}header{background:white;border-bottom:1px solid var(--line)}main,.bar{max-width:1240px;margin:auto;padding:0 4%}.bar,.row,nav,button,.tabs,.flex{display:flex;align-items:center;gap:12px}.bar{height:80px;justify-content:space-between}.logo{font-size:25px;font-weight:850;letter-spacing:-1px;gap:7px}.logo svg{width:34px;height:34px;color:var(--g);stroke-width:2.6}button,input,select{font:inherit;color:inherit}button{background:none;border:none;cursor:pointer;font-weight:700;padding:10px 12px;justify-content:center;border-radius:10px;gap:7px}button:hover{background:#ecf5ef;color:var(--g)}svg{height:18px;width:18px;flex:none;vertical-align:middle}nav button{color:#687972;height:80px;border-radius:0;font-size:14px;padding:0 9px}nav .on{color:var(--g);box-shadow:inset 0 -3px var(--g)}.tabs{gap:2px;border-radius:11px;background:#edf2ef;padding:4px;width:fit-content}.tabs button{font-size:13px;padding:8px 15px;color:#62736c}.tabs .on{background:white;color:var(--g);box-shadow:0 1px 5px #14392721;border-radius:8px}.avatar{background:#ffdfb1;border-radius:50%;height:39px;width:39px;color:#854626}.hero{background:linear-gradient(110deg,#d8f4e6,#e4f5db);border-radius:23px;overflow:hidden;position:relative;margin:30px 0;padding:34px 38px}.hero>*{position:relative}.hero .art{position:absolute;right:0;bottom:0;width:53%;height:auto}.eyebrow{display:flex;gap:6px;align-items:center;font-size:13px;color:#226854;font-weight:700}h1{font-size:clamp(29px,3.1vw,42px);letter-spacing:-1.8px;margin:12px 0 8px;line-height:1.2}p,small{color:#63756f;line-height:1.6;margin:5px 0 12px}small{font-size:12px;display:block;margin:4px 0}.hero p{font-size:15px;color:#425e54;margin-bottom:22px}.primary{background:var(--g);color:white;padding:14px 20px}.primary:hover{background:#005542;color:white}.grid{display:grid;grid-template-columns:1.85fr 1fr;gap:26px}.card,dialog{background:white;border:1px solid var(--line);border-radius:19px;padding:23px;box-shadow:0 2px 5px #11362103}.between{justify-content:space-between}.wrap{flex-wrap:wrap}h2,h3{margin:0;letter-spacing:-.65px}h2{font-size:21px}h3{font-size:16px;letter-spacing:-.3px}.link{color:var(--g);font-size:13px;padding:7px 2px}.listing{width:100%;text-align:left;justify-content:start;padding:19px 0;gap:15px;border-bottom:1px solid var(--line);border-radius:0}.listing:last-child{border:0;padding-bottom:6px}.grow{flex:1;min-width:0}.thumb{width:70px;height:70px;border-radius:15px;display:grid;place-items:center;flex:none}.thumb svg{width:48px;height:48px}.thumb svg.lucide{width:32px;height:32px}.listing strong{font-size:16px}.listing small{font-weight:500;font-size:13px}.badge{display:inline-flex;background:#e3f6ea;color:#12774f;padding:5px 10px;font-size:11px;font-weight:750;border-radius:20px;align-items:center;gap:5px}.badge:before{content:'';background:currentColor;width:6px;height:6px;border-radius:10px}.amber{color:#965609;background:#fff2d6}.blue{background:#e7efff;color:#375aaa}.end{text-align:right}.end small{margin-top:8px;font-size:12px}.end svg,small svg{width:14px;height:14px}.pool{border:1px solid var(--line);padding:16px;margin-top:14px;border-radius:14px}.pool .thumb{width:46px;height:46px;border-radius:11px}.pool svg{max-width:34px;max-height:34px}.pool small{margin:2px 0}.meter{background:#e9efeb;height:7px;border-radius:6px;overflow:hidden;margin:8px 0}.meter div{background:#14a478;height:100%}.outline{border:1px solid #b6dace;color:var(--g);width:100%;margin-top:13px}.filters{gap:20px;margin:12px 0 0;border-bottom:1px solid var(--line)}.filters button{padding:12px 0;border-radius:0;color:#667870;font-size:13px}.filters .on{box-shadow:inset 0 -2px var(--g);color:var(--g)}footer{padding:25px 0;color:#71837a;font-size:12px}dialog{width:min(520px,94vw);max-height:90dvh;color:inherit;padding:25px}dialog::backdrop{background:#062c2466;backdrop-filter:blur(3px)}dialog h2{margin-bottom:14px}label{display:block;margin:13px 0;font-size:13px;font-weight:700}input,select{display:block;width:100%;margin-top:6px;background:white;padding:11px;border:1px solid #cbd9d2;border-radius:9px;min-width:0}dialog .primary{width:100%;margin-top:13px}.note{background:#eff7f2;padding:12px;border-radius:11px;margin:12px 0;line-height:1.65;overflow-wrap:anywhere}.close{float:right;padding:4px}.msg{border-left:3px solid #8db9a9;padding:5px 10px;margin:10px 0;overflow-wrap:anywhere}.sp{margin-top:22px}.dim{color:#62746d}
+@media(max-width:960px){.grid{grid-template-columns:1fr}.bar{height:auto;flex-wrap:wrap;padding-top:13px;gap:5px}nav{order:3;width:100%;justify-content:space-around}nav button{height:49px}.hero .art{width:44%}.hero{padding:24px}.hero p{max-width:50%}}
+@media(max-width:650px){.bar,.row{gap:7px}.logo{font-size:18px}.logo svg{width:27px}.tabs button{padding:7px 10px}.avatar{height:34px;width:34px}nav{gap:0}nav button{font-size:12px;padding:0 4px}nav svg{display:none}.hero{margin:16px 0;padding:21px 19px 125px}.hero .art{width:85%;max-height:160px}.hero p{max-width:none;font-size:13px;margin-bottom:11px}.primary{padding:11px 15px}.card{padding:15px}.thumb{width:45px;height:52px;border-radius:10px}.thumb svg{width:36px;height:36px}.listing{gap:8px}.listing strong{font-size:14px}.listing small,.end small{font-size:11px}.listing>svg{display:none}.badge{font-size:10px;padding:4px 6px}h2{font-size:18px}.filters{gap:14px}.grid{gap:15px}.bar>.row{gap:3px}.bar .link{padding:4px}.hero h1{font-size:28px}}
+.hero .rewardLink{display:inline-flex;vertical-align:middle;margin-top:8px;color:white;border:1px solid #ffffff99;background:#073b30df}
+.hero .rewardLink:hover{background:#00634c}
+.rewardStats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:16px;border-radius:14px;margin:16px 0;background:#e6f6ed;color:#075741}
+.rewardStats b{font-size:22px}
+.rewardStats small{margin:0}
+.rewardRow{display:grid;grid-template-columns:28px 1fr auto auto;align-items:center;gap:9px;padding:10px 4px;border-bottom:1px solid var(--line);font-size:13px}
+.rewardRow.personal{background:#eef8f1;color:#00543e}
+.place{display:grid;place-items:center;border-radius:50%;height:28px}
+.place1{background:#ffdf8e;color:#623d00}.place2{background:#e2e8ef;color:#35445a}.place3{background:#f7d3b6;color:#6f3519}
+@media(max-width:450px){.rewardRow{font-size:12px;gap:5px}.rewardRow strong{overflow-wrap:anywhere}}
+</style>
+<header id="head"></header><main id="root"></main><waste-photos></waste-photos><dialog id="modal"></dialog>
+<script>ICONDATA</script><script>
+const $=id=>document.getElementById(id),icon=n=>'<i data-lucide="'+n+'"></i>',btn=(t,a,c='')=>`<button type=button class="${c}" onclick="${esc(a)}">${t}</button>`,esc=t=>String(t).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
+const art=`<svg class="art" viewBox="0 0 600 260" aria-hidden="true">
+<circle cx="368" cy="120" r="100" fill="#fff6c0"/>
+<path fill="#fff" opacity=".8" d="M120 79q3-13 18-12q12-30 35-7q22-3 27 19M405 58q7-14 22-11q15-28 34-5q23-2 28 16"/>
+<path stroke="#437b67" fill="none" stroke-width="2.4" d="M246 41q8 0 11 7q4-8 11-8m-40 17q6 0 8 5q3-6 9-6m244 31q6 0 9 6q3-7 10-7"/>
+${[110,145,180,210,248,280,320,380,420,455,495,545,580].map((x,i)=>`<g transform="translate(${x} ${[132,99,123,84,114,74,100,109,88,124,105,64,100][i]})" fill="${i%2?'#afdac4':'#c0e4cf'}"><path d="M0 130V0H43V130M8 0v-6h20v6"/><path stroke="#e1f3df" stroke-width="6" stroke-dasharray="6 7" d="M10 9v80M21 9v80M32 9v80"/></g>`).join('')}
+<path fill="#96d39d" d="M0 260Q100 170 225 192T600 167V260"/>
+${[ [130,148,.62],[182,119,.75],[544,120,1],[595,90,1.1],[74,186,.5],[490,164,.6]].map(([x,y,s],i)=>`<g transform="translate(${x} ${y}) scale(${s})"><path fill="${['#48ae74','#80c45a','#399e65','#83c65e'][i%4]}" d="M0 64C-66 70-41 16-34 9C-29-43 22-54 29 1C70 46 32 69 0 64"/><path stroke="#23624a" stroke-width="4" fill="none" d="M0 104V0M0 42L-19 21M0 29L17 11"/></g>`).join('')}
+<path fill="#62b77a" d="M44 260Q160 200 263 216T600 202V260"/><ellipse cx="337" cy="235" rx="227" ry="10" fill="#267458" opacity=".45"/>
+<rect x="207" y="88" width="186" height="123" rx="10" fill="#057360"/><rect x="222" y="88" width="171" height="116" rx="9" fill="#169675"/><path d="M231 97h151" stroke="#46b492" stroke-width="4"/><text x="270" y="176" font-family="Arial" font-size="81" fill="white">♻︎</text>
+<path fill="#ffbd45" d="M398 208V120Q398 112 407 112H449Q460 112 465 125L488 166V210"/><path fill="#164840" d="M410 157v-33h38q5 0 8 8l15 28h-57z"/><path fill="#8bd4c4" d="M415 129h28l-23 25h-5"/><path stroke="#65452f" stroke-width="4" d="M411 171h12"/><path fill="#163f37" d="M200 200H493V214H200Z"/><rect x="474" y="180" width="14" height="10" rx="3" fill="#fff6ce"/>
+${[258,445].map(x=>`<circle cx="${x}" cy="212" r="25" fill="#153b37"/><circle cx="${x}" cy="212" r="13" fill="#ceded0"/><circle cx="${x}" cy="212" r="6" fill="#54766c"/>`).join('')}
+<path fill="#14699a" d="M137 172h53l-5 61h-42"/><path fill="#299bd0" d="M150 172h40l-5 61h-30"/><rect x="132" y="166" width="62" height="9" rx="3" fill="#115383"/><path fill="#e9a34e" d="M87 202l32-7 23 8v31l-30 6-25-8"/><path fill="#ffcd7c" d="M87 202l32-7 23 8-30 7"/><path fill="#bf763a" d="M87 202l25 8v30l-25-8"/><path fill="#ffde93" d="M99 198l26 9v13l6-1v-14l-25-8"/>
+<path fill="#106047" d="M514 241q-41-32-9-24q-4-55 20 3q40-52 12 2q52-12 7 19M57 251q-54-36-8-20q-3-59 17 4q36-37 15 11"/>
+</svg>`
+const cats=['Dry recyclable','Wet / biodegradable','Sanitary','Domestic hazardous','E-waste','Construction & demolition'],items=['Cardboard,Newspapers,Plastic bottles,Metal,Glass,Plastic film','Food scraps,Garden waste,Fruit peels','Diapers,Sanitary products','Batteries,Expired medicines,Paint,Chemicals,CFL bulbs,Inverter batteries','Laptop,Phone,Cables,Chargers,Appliances','Rubble,Concrete,Tiles,Reusable bricks,Doors'].map(x=>x.split(',')),zones=['Indiranagar','Domlur','Ulsoor','Koramangala'],names=['Aarav Shah','Meera Rao','Rohan Das','Priya Nair'],firms=['GreenLine Scrap','Namma Recyclers','Urban Compost','SafeCare Collection','EcoSafe Bengaluru','ByteCycle','BuildBack','Bulk Paper Co.'],modes=['Sell','Free pickup','Paid disposal'],hours=[72,6,6,48,120,120],extra=[48,6,6,24,48,48],tips=['Keep materials clean, dry and separated.','Arrange prompt composting or biogas collection.','Wrap separately. Use designated sanitation services. No photos.','Keep items separate. Contact a designated hazardous waste centre promptly.','Remove personal data. Use registered e-waste channels.','Use designated debris services. Separate reusable materials.']
+const H=3600000,now=()=>Date.now()+d.offset*H,total=r=>Object.values(r.q).reduce((a,b)=>a+b,0),openR=r=>!r.state,allowed=(c,m)=>c===2||c===3&&m!==5||c===5&&m<3?[1,2]:c===1?[1,2,0]:[0,1,2]
+function listing(c,m,q,pool=false,z=0,mode=allowed(c,m)[0]){return {c,m,q,pool,z,mode,time:Date.now(),talk:{},goal:20}}
+function seed(){
+let a=[listing(0,0,{0:8}),listing(0,1,{0:5}),listing(4,0,{0:2}),listing(0,2,{1:6,2:8},true),listing(0,0,{1:9,3:7},true),listing(1,0,{2:3}),listing(0,1,{3:12},false,1)]
+a[0].talk[0]={interest:true,msg:['GreenLine Scrap • We can collect this week.'],offer:{by:'b0',price:14,slot:'Tomorrow, 10 am',yes:['b0']}}
+a[0].talk[1]={interest:true,msg:[]}
+a[2].state='Scheduled';a[2].winner=5;a[2].talk[5]={interest:true,msg:[],offer:{price:650,slot:'Saturday, 3 pm',yes:['b5','s0']}}
+return {a,offset:0,s:0,b:0,p:firms.map((_,i)=>({c:[0,0,1,2,3,4,5,0][i],min:[2,5,.1,.1,.1,.1,1,15][i],max:500,z:0,radius:10,active:true,material:i===7?0:-1,mode:-1})),logs:[]}}
+let d=JSON.parse(localStorage.getItem('rlDemo3')||'null')||seed(),buyer=false,page=0,filter=0
+const save=()=>localStorage.setItem('rlDemo3',JSON.stringify(d)),me=()=>buyer?'b'+d.b:'s'+d.s,who=()=>buyer?firms[d.b]:names[d.s],mine=r=>d.s in r.q,dist=(r,p)=>Math.abs([0,2,3,6][r.z]-[0,2,3,6][p.z]),match=(r,i,p=d.p[i])=>p.active&&r.c===p.c&&(p.material<0||r.m===p.material)&&(p.mode<0||p.mode===r.mode)&&dist(r,p)<=p.radius&&total(r)>=p.min&&total(r)<=p.max,eligible=r=>firms.map((_,i)=>i).filter(i=>match(r,i)),title=r=>items[r.c][r.m],code=i=>'RL'+(1201+i)
+function tick(){let change=false;d.a.forEach((r,i)=>{if(!openR(r))return;let age=(now()-r.time)/H;if(age>=hours[r.c]&&!r.re){r.re=true;d.logs.unshift(code(i)+' '+title(r)+' automatically relisted');change=true}if(age>=hours[r.c]+extra[r.c]){r.state='Expired';d.logs.unshift(code(i)+' '+title(r)+' expired');change=true}});return change}
+function left(r){let t=Math.ceil((hours[r.c]+(r.re?extra[r.c]:0)-(now()-r.time)/H)*60);return (t>60?Math.floor(t/60)+'h ':'')+t%60+'m left'}
+function thumb(r){let n=title(r),b=n==='Cardboard',paper=n==='Newspapers';return `<div class=thumb style="background:${b?'#fff0db':paper?'#e9f1f5':['#e0f1ff','#e5f6d9','#ffe9f1','#fff1dd','#eeebff','#f1eade'][r.c]};color:${['#2580b0','#408348','#b95279','#b66a18','#6655a7','#996337'][r.c]}">${b?'<svg viewBox="0 0 60 60"><path fill="#b46a32" d="M5 17l24 10v29L5 44"/><path fill="#df9248" d="M29 27l26-10v27L29 56"/><path fill="#f7bc72" d="M5 17L31 6l24 11-26 11"/><path fill="#ffe0a8" d="M15 13l24 11v12l7-3V21L22 10"/><path stroke="#773c21" stroke-width="2" d="M10 39l10 5m-10-9 6 3"/></svg>':paper?'<svg viewBox="0 0 60 60"><g transform="rotate(-12 30 30)"><rect x="6" y="14" width="46" height="36" rx="3" fill="#93abb3"/><rect x="9" y="10" width="46" height="34" rx="2" fill="white"/><path stroke="#637d88" stroke-width="3" d="M14 16h36m-36 7h14m-14 6h14m-14 7h36"/><path fill="#9ab0b8" d="M34 21h16v11H34z"/><path stroke="#d49457" stroke-width="3" d="M30 10v40M6 30h49"/></g></svg>':icon(['bottle-wine','leaf','heart-pulse','battery-warning','laptop','brick-wall'][r.c])}</div>`}
+function status(r){return r.state||(r.re?'Relisted':Object.values(r.talk).some(t=>t.offer)?'Negotiating':'Active')}
+function line(r,i=d.a.indexOf(r)){let s=status(r),n=Object.values(r.talk).filter(t=>t.interest).length;return btn(thumb(r)+`<div class=grow><strong>${title(r)}${r.pool?' · Pool':''}</strong><small>${total(r)} kg · ${zones[r.z]}</small><small style="color:var(--g)">${buyer?modes[r.mode]:r.state?firms[r.winner]||'View history':n?n+' interested buyer'+(n>1?'s':''):eligible(r).length+' eligible buyers'}</small></div><div class=end><span class="badge ${s==='Negotiating'?'amber':r.state?'blue':''}">${s}</span><small>${openR(r)?icon('clock')+' '+left(r):r.talk[r.winner]?.offer.slot?esc(r.talk[r.winner].offer.slot):code(i)}</small></div>`+icon('chevron-right'),'detail('+i+')','listing')}
+function poolCard(r){let i=d.a.indexOf(r);return `<div class=pool><div class=row>${thumb(r)}<div><h3>${title(r)} pool</h3><small>${zones[r.z]} · ${Object.keys(r.q).length} households</small></div></div><div class="row between sp"><b>${total(r)} / ${r.goal} kg</b><small>${left(r)}</small></div><div class=meter><div style="width:${Math.min(100,total(r)*100/r.goal)}%"></div></div>${btn(mine(r)?'View pool':'Join pool '+icon('arrow-right'),'detail('+i+')','outline')}</div>`}
+const empty='<p class=sp>No requests here yet.</p>',icons=()=>lucide.createIcons(),show=(name,html)=>{modal.innerHTML=btn(icon('x'),'modal.close()','close')+'<h2>'+name+'</h2>'+html;icons();modal.showModal();modal.scrollTop=0}
+function go(p){page=p;filter=0;modal.close();render()}
+function switchRole(b){buyer=b;go(0)}
+function rewardEvent(i){
+ const r=d.a[i],offer=r?.talk[r.winner]?.offer
+ if(!offer||r.state!=='Completed')return null
+ const weights=Object.fromEntries(Object.entries(r.q).map(([k,v])=>['s'+k,Math.round(v*10)]))
+ const parties=['b'+r.winner,...Object.keys(weights)]
+ if(!parties.includes(me())||!parties.every(id=>offer.yes.includes(id)))return null
+ return {listing:1201+i,state:r.state,buyer:'b'+r.winner,weights,approved:parties}
+}
+function rewardRequest(event=null){
+ const areas={}
+ names.forEach((_,i)=>areas['s'+i]=d.a.slice().reverse().find(r=>i in r.q)?.z??0)
+ d.p.forEach((p,i)=>areas['b'+i]=p.z)
+ return {demo:d.a[0].time,user:me(),areas,event}
+}
+// Standalone downloads cannot reach the Python ledger. Keep preview data separate.
+function previewRewards({demo,user,areas,event}){
+ const key='rewardPreview:'+demo
+ const data=JSON.parse(localStorage.getItem(key))||{areas,records:{}}
+ const area=data.areas[user],scores={}
+ for(const [id,z] of Object.entries(data.areas))if(z===area)scores[id]=[id,0,0,0]
+ if(event){
+  const entry=data.records[event.listing]??={event,confirmed:[]}
+  if(!entry.confirmed.includes(user))entry.confirmed.push(user)
+ }
+ const history=[]
+ for(const {event:e,confirmed} of Object.values(data.records)){
+  const weight=Object.values(e.weights).reduce((a,b)=>a+b,0)
+  const points=e.approved.every(id=>confirmed.includes(id))?
+    (weight<10?0:weight<=50?5:weight<=150?20:weight<=250?45:60):null
+  if(confirmed.includes(user))history.unshift([e.listing,weight,points])
+  if(points!==null)for(const id of confirmed){
+   const row=scores[id]
+   if(row){row[1]+=points;row[2]+=weight;row[3]++}
+  }
+ }
+ localStorage.setItem(key,JSON.stringify(data))
+ return {area,history,rows:Object.values(scores).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))}
+}
+async function rewardData(event){
+ const request=rewardRequest(event)
+ if(location.protocol==='file:')return previewRewards(request)
+ const response=await fetch('/rewards',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(request)})
+ if(!response.ok)throw Error('Rewards unavailable')
+ return response.json()
+}
+function rewardMarkup({area,rows,history}){
+ const name=id=>(id[0]==='s'?names:firms)[+id.slice(1)]
+ const rank=i=>rows.findIndex(r=>r[1]===rows[i][1])+1
+ const pos=rows.findIndex(r=>r[0]===me()),[,points,weight,count]=rows[pos]
+ const confirmed=new Set(history.map(r=>r[0]))
+ const pending=d.a.map((r,i)=>rewardEvent(i)&&!confirmed.has(1201+i)?
+  '<div class="row between wrap"><b>'+code(i)+' · '+title(r)+' · '+total(r)+' kg</b>'+btn('Confirm pickup','leaderboard('+i+')','link')+'</div>':'').join('')
+ return '<div class="row">'+icon('map-pin')+'<strong>'+zones[area]+' · Bengaluru</strong></div>'+
+ '<div class="rewardStats">'+[['#'+rank(pos),'Area rank'],[points,'Points'],[weight/10,'kg exchanged'],[count,'Exchanges']].map(([v,k])=>'<div><b>'+v+'</b><small>'+k+'</small></div>').join('')+'</div>'+
+ (pending?'<h3>Confirm completed pickups</h3>'+pending:'')+
+ '<h3>Area rankings</h3>'+rows.map(([id,p,w],i)=>'<div class="rewardRow '+(id===me()?'personal':'')+'"><b class="place place'+(p?rank(i):0)+'">'+rank(i)+'</b><strong>'+esc(name(id))+(id===me()?' (you)':'')+'</strong><span>'+w/10+' kg</span><b>'+p+' pts</b></div>').join('')+
+ '<small>Equal points share a rank. Your area is set from your pickup or base area when rewards start.</small>'+
+ '<h3>Exchange history</h3>'+(history.map(([n,w,p])=>'<p class="row between"><span>RL'+n+' · '+w/10+' kg</span><b>'+(p===null?'Awaiting confirmations':'+'+p+' pts')+'</b></p>').join('')||'<p>No confirmed pickups yet.</p>')+
+ '<small>All participants must confirm. Each earns points on the full exchange weight, including pools. Under 1 kg earns 0, up to 5 kg earns 5, up to 15 earns 20, up to 25 earns 45 and above 25 earns 60.</small>'+
+ (location.protocol==='file:'?'<small>Offline preview · Scores stay in this browser. Use the Windows launcher for server records.</small>':'')
+}
+let rewardView=0
+async function leaderboard(i){
+ const version=++rewardView
+ show('Area leaderboard','<div id="rewardBody" aria-live="polite">Loading scores…</div>')
+ const body=$('rewardBody')
+ try{
+  const result=await rewardData(i===undefined?null:rewardEvent(i))
+  if(version!==rewardView||!body.isConnected)return
+  body.innerHTML=rewardMarkup(result)
+  icons()
+ }catch{
+  body.innerHTML='<p>Unable to load rewards. Check that start-navachakra.bat is running. Your listing is unchanged.</p>'+btn('Retry','leaderboard()','outline')
+ }
+}
+async function pickupRewards(i){
+ const event=rewardEvent(i),panel=$('pickupReward')
+ if(!event||!panel)return
+ try{
+  const data=await rewardData(event)
+  const earned=data.history.find(r=>r[0]===event.listing)?.[2]
+  panel.textContent=earned==null?'Pickup confirmed. Waiting for the other participants.':'Pickup confirmed · +'+earned+' points'
+ }catch{panel.textContent='Pickup saved. Retry confirmation in the leaderboard.'}
+}
+
+function render(){
+tick();save()
+let nav=['Overview',buyer?'Requests':'My listings','Pools','Messages'],a=d.a.filter(r=>buyer?(openR(r)?match(r,d.b):r.winner===d.b):mine(r)).reverse(),pools=d.a.filter(r=>r.pool&&openR(r)&&(!buyer||match(r,d.b))).reverse(),active=a.filter(r=>openR(r)||r.state==='Scheduled'),history=a.filter(r=>!active.includes(r)),threads=[]
+a.forEach(r=>Object.keys(r.talk).forEach(k=>{if(!buyer||+k===d.b)threads.push(btn(icon('messages-square')+title(r)+' · '+(buyer?Object.keys(r.q).map(x=>names[x]).join(', '):firms[k])+' · '+status(r),'chat('+d.a.indexOf(r)+','+k+')','outline'))}))
+head.innerHTML=`<div class=bar><div class="row logo">${icon('recycle')}Navachakra</div><nav>${nav.map((x,j)=>btn(icon(['layout-dashboard','package','users','message-circle'][j])+x,'go('+j+')',page===j?'on':'')).join('')}</nav><div class=row><div class=tabs>${btn('Seller','switchRole(false)',buyer?'':'on')+btn('Buyer','switchRole(true)',buyer?'on':'')}</div>${btn(icon('bell'),'alerts()','link')+btn(who().split(' ').map(x=>x[0]).slice(0,2).join(''),'account()','avatar')}</div></div>`
+let action=buyer?btn(icon('sliders-horizontal')+' Preferences','prefs()','primary'):btn(icon('plus')+' New listing','create()','primary')
+let list=(full)=>`<section class=card><div class="row between"><h2>${buyer?'Matching requests':'My listings'}</h2>${full?action:btn('View all '+icon('arrow-right'),'go(1)','link')}</div><div class="row filters">${['Active ('+active.length+')','History ('+history.length+')'].map((x,j)=>btn(x,'filter='+j+';render()',filter===j?'on':'')).join('')}</div>${(filter?history:active).slice(0,full?999:4).map(r=>line(r)).join('')||empty}</section>`
+let poolside=`<section class=card><div class="row between"><h2>Community pools</h2>${btn('See all','go(2)','link')}</div><p>Combine loads for easier pickups.</p>${pools.filter(r=>buyer||!mine(r)).slice(0,2).map(poolCard).join('')||empty}</section>`
+root.innerHTML=(page===0?`<section class=hero><div class=eyebrow>${icon('map-pin')} Bengaluru, Karnataka</div><h1>Welcome back, ${buyer?firms[d.b].split(' ')[0]:who().split(' ')[0]}!</h1><p>${buyer?'Find local requests that fit your collection route.':'List your waste, find buyers and pool with neighbours.'}</p>${action} ${btn(icon('trophy')+' Leaderboard','leaderboard()','rewardLink')}</section><div class=grid>${list(false)}${poolside}</div>`:page===1?'<div class=sp>'+list(true)+'</div>':page===2?`<section class="card sp"><div class="row between wrap"><h2>Community pools</h2>${buyer?'':btn('Join by code','byCode()','link')+btn('+ Create pool','create(true)','primary')}</div><p>Combine the same material in one neighbourhood. Keep each contribution separate.</p>${pools.map(r=>line(r)).join('')||empty}</section>`:'<section class="card sp"><h2>Messages</h2>'+ (threads.join('')||'<p>Contact a match from a listing to start a conversation.</p>')+'</section>')+`<footer class="row between wrap">${btn("Sign out","signOut()","link")}<a style="color:var(--g)" href="index.html" download="Navachakra.html">Download demo</a><span>Demo · ${who()} · Simulated buyers & rates</span>${btn(icon('settings-2')+' Demo controls','account()','link')}</footer>`
+icons()}
+const select=(id,list,v=0,ch='')=>`<select id="${id}" onchange="${ch}">${list.map((x,i)=>`<option value="${i}" ${i===v?'selected':''}>${x}</option>`).join('')}</select>`,num=(id,v='',min=.1)=>`<input id="${id}" required type=number min="${min}" max=100000 step=.1 value="${v}">`,val=id=>+$ (id).value,form=(body,action,label)=>`<form onsubmit="event.preventDefault();${action}">${body}<button class=primary>${label}</button></form>`
+function account(){show('Demo controls',`<p>Switch profiles to try both sides of a deal. Data stays in this browser.</p><label>Seller${select('sel',names,d.s,'d.s=val(this.id);switchRole(false)')}</label><label>Buyer · simulated credentials${select('buy',firms.map((x,i)=>x+' · '+cats[d.p[i].c]),d.b,'d.b=val(this.id);switchRole(true)')}</label>${btn('Use selected seller','d.s=val("sel");switchRole(false)','outline')+btn('Use selected buyer','d.b=val("buy");switchRole(true)','outline')}<div class=note>Demo time · +${d.offset} hours<br>Advance time to test automatic relisting and expiry.</div><div class=row>${[6,24,72].map(x=>btn('+'+x+' hours','d.offset+='+x+';render();alerts()','outline')).join('')}</div>${btn('Sign out','signOut()','outline')}${btn('Reset sample data','if(confirm("Reset all demo activity?")){d=seed();switchRole(false)}','link')}`)}
+function alerts(){show('Activity',d.logs.map(x=>'<div class=note>'+esc(x)+'</div>').join('')||'<p>No new activity yet.</p>')}
+function log(t){d.logs.unshift(t);render()}
+function prefs(){let p=d.p[d.b];show('Buyer preferences',form(`<p>${who()} · ${cats[p.c]}<br>Category fixed by demo verification.</p><label>Material${select('mat',['All materials',...items[p.c]],p.material+1)}</label><label>Transaction${select('typ',['All types',...modes],p.mode+1)}</label><label>Base area${select('zone',zones,p.z)}</label><label>Radius in km · estimated${num('rad',p.radius,0)}</label><div class=row><label>Min kg${num('lo',p.min)}</label><label>Max kg${num('hi',p.max)}</label></div><label>Availability${select('avail',['Accepting requests','Paused'],+!p.active)}</label>`,'setPrefs()','Save preferences'))}
+function setPrefs(){if(val('lo')>val('hi'))return alert('Check quantity range');Object.assign(d.p[d.b],{min:val('lo'),max:val('hi'),z:val('zone'),radius:val('rad'),active:!val('avail'),material:val('mat')-1,mode:val('typ')-1});go(0)}
+function addressField(value=''){
+ return '<label>Exact pickup address (required)<input id="pickupAddress" required pattern=".*\\S.*" maxlength="240" value="'+esc(value)+'" placeholder="Flat or house number, street, locality, PIN code" aria-describedby="addressHelp"></label><small id="addressHelp">Use a sample address in this demo. The selected buyer sees it once pickup is scheduled. Anyone using this browser can switch profiles.</small>'
+}
+function pickupDetails(r){
+ const rows=Object.entries(r.addresses||{}).filter(([id])=>r.q[id]&&(buyer?r.state==='Scheduled'&&r.winner===d.b:+id===d.s))
+ return rows.length?'<div class="note"><b>Exact pickup address</b>'+rows.map(([id,address])=>'<div>'+(r.pool?names[id]+' · ':'')+esc(address)+'</div>').join('')+'</div>':''
+}
+function create(pool=false,r={c:0,m:0,z:0}){show('New listing',form(`<label>Waste category${select('cat',cats,r.c,'materials()')}</label><label>Material<div id=materialsBox></div></label><div id=guide></div><div class=row><label class=grow>Weight (kg)${num('kg',r.q?.[d.s]||'')}</label><label class=grow>Pickup area${select('zone',zones,r.z)}</label></div>${addressField(r.addresses?.[d.s])}<label>Listing type${select('kind',['Individual listing','Community pool'],+pool,'target()')}</label><div id=goal></div><div id=photo></div>`,'publish()','Publish & find buyers'));materials(r.m);target()}
+function target(){$('goal').innerHTML=val('kind')?'<label>Pool target (kg)'+num('aim',20)+'</label>':''}
+function materials(m=0){let c=val('cat');$('materialsBox').innerHTML=select('mat',items[c],m,'guideText()');$('photo').innerHTML=c===2?'':'<label>Optional photo<input id=pic type=file accept="image/*"></label>';guideText()}
+function guideText(){let c=val('cat');$('guide').innerHTML='<label>Transaction'+select('typ',allowed(c,val('mat')).map(i=>modes[i]))+'</label><small>'+(c>=2?'Designated collectors only. ':'')+tips[c]+' Relists after '+hours[c]+'h, then expires after another '+extra[c]+'h.</small>'}
+async function publish(){let c=val('cat'),m=val('mat'),r=listing(c,m,{[d.s]:val('kg')},!!val('kind'),val('zone'),allowed(c,m)[val('typ')]);r.addresses={[d.s]:$('pickupAddress').value.trim()};r.time=now();if(r.pool)r.goal=val('aim')
+let f=$('pic')?.files[0];if(f){try{let img=await createImageBitmap(f),canvas=document.createElement('canvas'),s=Math.min(1,480/Math.max(img.width,img.height));canvas.width=img.width*s;canvas.height=img.height*s;canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);r.photo=canvas.toDataURL('image/jpeg',.65)}catch{return alert('Choose a JPG or PNG image.')}}
+d.a.push(r);let i=d.a.length-1;filter=0;log(code(i)+' published · '+eligible(r).length+' eligible buyers');detail(i)}
+function byCode(){show('Join by code',form('<input id=invite required placeholder="RL1204">','lookup()','Find pool'))}
+function lookup(){let i=d.a.findIndex((r,j)=>r.pool&&openR(r)&&code(j)===$('invite').value.trim().toUpperCase());if(i<0)return alert('Active pool not found');detail(i)}
+function nearby(r){return d.a.filter(x=>x.pool&&openR(x)&&!mine(x)&&x.z===r.z&&x.c===r.c&&x.m===r.m&&x.mode===r.mode)}
+function changePool(i,source=-1,leave=false){let r=d.a[i];if(!confirm('Changing the weight resets existing offers. Continue?'))return
+if(leave){delete r.q[d.s];delete r.addresses?.[d.s];if(!total(r))r.state='Cancelled'}else{
+const address=source<0?$('pickupAddress')?.value.trim():d.a[source].addresses?.[d.s]
+if(address)(r.addresses??={})[d.s]=address
+r.q[d.s]=source<0?val('weight'):d.a[source].q[d.s];if(source>=0)d.a[source].state='Moved to '+code(i)}
+r.talk={};log(code(i)+' pool updated · '+total(r)+' kg');if(leave)go(2);else detail(i)}
+function detail(i){let r=d.a[i],a=eligible(r),live=openR(r),self=mine(r),s=`<div class="row">${thumb(r)}<div><b>${total(r)} kg · ${modes[r.mode]}</b><small>${zones[r.z]} · ${code(i)} · ${status(r)}</small></div></div>${r.photo?'<img style="max-width:100%" src="'+r.photo+'">':''}<div class=note>${cats[r.c]} · ${tips[r.c]} ${r.c>=2?'Designated partners only.':''}<small>${live?left(r)+(r.re?' until expiry':' until automatic relisting'):''}</small></div>`
+s+=pickupDetails(r)
+if(r.pool)s+='<h3>Pool · '+code(i)+' · '+total(r)+' / '+r.goal+' kg</h3><small>Share this code with neighbours. Separate pickups, one deal.</small>'+Object.entries(r.q).map(([k,v])=>'<p>'+names[k]+' · '+v+' kg</p>').join('')
+if(r.winner!=null)s+=btn('Deal with '+firms[r.winner],'chat('+i+','+r.winner+')','primary')
+else if(!live){if(!buyer&&self)s+=btn('Create fresh listing','create(false,d.a['+i+'])','primary')}
+else if(buyer)s+=btn(r.talk[d.b]?.interest?'View conversation':'Express interest & contact','interest('+i+')','primary')
+else if(!self)s+=form('<label>Your contribution (kg)'+num('weight')+'</label>'+addressField(),'changePool('+i+')','Join pool')
+else{
+s+='<h3>Buyer matches ('+a.length+')</h3><small>Contact a buyer to propose terms. Switch to their profile to reply.</small>'+a.sort((x,y)=>Number(!!r.talk[y]?.interest)-Number(!!r.talk[x]?.interest)).map(k=>btn(firms[k]+' · '+dist(r,d.p[k])+' km · '+(r.talk[k]?.interest?'Interested':'Contact')+' →','chat('+i+','+k+')','outline')).join('')
+if(!a.length)s+='<p>No matches yet. Try pooling or contact your municipal collection service.</p>'
+if(!r.pool){s+=nearby(r).map(x=>btn('Move to nearby '+code(d.a.indexOf(x))+' · '+total(x)+' kg','changePool('+d.a.indexOf(x)+','+i+')','outline')).join('');s+=btn('Turn into community pool','if(confirm("Start pool and clear existing offers?")){d.a['+i+'].pool=true;d.a['+i+'].talk={};render();detail('+i+')}','outline')}
+s+=r.pool?btn('Leave pool','changePool('+i+',-1,true)','link'):btn('Cancel listing','if(confirm("Withdraw listing?")){d.a['+i+'].state="Cancelled";go(1)}','link')}
+if(rewardEvent(i))s+='<div id=pickupReward></div>'+btn(icon('trophy')+' Rewards & confirmations','leaderboard()','outline')
+show(title(r),s)}
+function thread(i,k){return d.a[i].talk[k]??={msg:[]}}
+function interest(i){thread(i,d.b).interest=true;log(who()+' interested in '+code(i));chat(i,d.b)}
+function chat(i,k){let r=d.a[i],t=thread(i,k),o=t.offer,can=openR(r)&&match(r,k),party=['b'+k,...Object.keys(r.q).map(x=>'s'+x)],s='<p>'+title(r)+' · '+total(r)+' kg · '+modes[r.mode]+' · '+code(i)+'</p>'+t.msg.map(x=>'<div class=msg>'+esc(x)+'</div>').join('')
+if(o)s+='<div class=note><b>'+(r.mode===2?'Disposal fee':r.mode===1?'Free pickup':'Seller earnings')+' · ₹'+(total(r)*o.price).toFixed(2)+'</b><br>'+esc(o.slot)+'<br>'+Object.entries(r.q).map(([j,v])=>names[j]+' · ₹'+(v*o.price).toFixed(2)).join('<br>')+'<small>Approved by '+o.yes.length+' of '+party.length+' participants</small></div>'
+if(can||r.state==='Scheduled'&&k===r.winner)s+=form('<input required pattern=".*\\S.*" maxlength=280 id=message placeholder="Write a message">','send('+i+','+k+')','Send message')
+if(can){if(o)s+=(o.yes.includes(me())?'<p>Waiting for remaining approvals.</p>':btn('Accept terms','approve('+i+','+k+')','primary'))+btn('Decline offer','decline('+i+','+k+')','link')
+s+=form((r.mode===1?'':'<label>'+(r.mode===2?'Seller pays':'Buyer pays')+' ₹ per kg'+num('price',o?.price??'')+'</label>')+'<label>Pickup date, time & terms<input id=slot required pattern=".*\\S.*" maxlength=140 placeholder="Tomorrow at 10 am, lobby" value="'+esc(o?.slot||'')+'"></label>','offer('+i+','+k+')',o?'Send counteroffer':'Propose terms')}
+else if(r.state==='Scheduled'&&r.winner===k)s+=btn('Mark collection complete','d.a['+i+'].state="Completed";log("Pickup completed · '+code(i)+'");detail('+i+');pickupRewards('+i+')','primary')+btn('Reopen negotiation','reopen('+i+','+k+')','outline')
+else s+='<p>'+ (r.state||'Outside current preferences')+' · Conversation closed</p>'
+s+=btn('Back to listing','detail('+i+')','link');show(firms[k],s)}
+function send(i,k){thread(i,k).msg.push(who()+' · '+$('message').value);log('Message on '+code(i)+' from '+who());chat(i,k)}
+function offer(i,k){let r=d.a[i],t=thread(i,k);if(buyer)t.interest=true;t.offer={by:me(),yes:[me()],price:r.mode===1?0:val('price'),slot:$('slot').value};t.msg.push(who()+' proposed ₹'+t.offer.price+'/kg · '+t.offer.slot);log('New offer on '+code(i));chat(i,k)}
+function decline(i,k){let t=thread(i,k);delete t.offer;t.msg.push(who()+' declined the offer');log('Offer declined · '+code(i));detail(i)}
+function approve(i,k){let r=d.a[i],o=thread(i,k).offer;o.yes.push(me());if(o.yes.length===Object.keys(r.q).length+1){r.winner=k;r.state='Scheduled'}log(code(i)+' · '+who()+' approved terms');chat(i,k)}
+function reopen(i,k){if(!confirm('Cancel this schedule and request fresh approval?'))return;let r=d.a[i];delete r.state;delete r.winner;r.time=now();r.re=false;Object.values(r.talk).forEach(t=>delete t.offer);log('Negotiation reopened · '+code(i));chat(i,k)}
+const welcome=document.createElement('div')
+document.body.prepend(welcome)
+welcome.id='welcome'
+welcome.innerHTML=`<style>
+body.welcoming{background:#f7f7ed}body.welcoming header,body.welcoming main{display:none}
+#welcome{overflow:clip;background:radial-gradient(ellipse at 12% 15%,#d5f0da,transparent 32%),#f7f7ed;color:#103f33}
+#introNav{display:flex;align-items:center;justify-content:space-between;height:86px;max-width:1220px;margin:auto;padding:0 5%}
+#introNav small,.cap{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#22674e}
+#introGrid{max-width:1220px;padding:0 5%;margin:auto;display:grid;grid-template-columns:56% 40%;gap:4%;align-items:start}
+#introHero{min-height:calc(100svh - 86px);display:flex;flex-direction:column;justify-content:center;align-items:start;padding:24px 0 38px}
+#introHero h1{font-size:clamp(48px,5.55vw,82px);letter-spacing:-.062em;line-height:1.03;margin:16px 0}
+#introHero em{font-family:Georgia,serif;color:#007957;font-weight:400}
+#introHero p{max-width:450px;font-size:17px;color:#3e6255}
+#introHero .art{width:96%;height:auto;max-height:32vh;margin:0 0 18px;align-self:center}
+#introHero .art circle:first-child{fill:#ffda69}
+#introHero button{padding-left:0;color:#12634e}
+#introHero button svg{animation:nudge 1.8s infinite}
+@keyframes nudge{50%{transform:translateY(5px)}}
+#dock{position:sticky;top:20vh;grid-column:2;grid-row:1;transform-origin:right center;z-index:4}
+#entryCard{background:#fff;border:1px solid #dce7da;padding:clamp(24px,3vw,46px);border-radius:30px;box-shadow:0 24px 70px #20482e16;position:relative;overflow:hidden}
+#entryCard h2{font-size:34px;letter-spacing:-1.6px;margin:18px 0 6px}
+#entryCard .tabs{width:100%;padding:5px;margin:22px 0;background:#edf4ef}
+#entryCard .tabs button{flex:1;padding:13px 0;font-size:15px}
+#entryCard select{padding:14px;background:white;margin:9px 0 19px}
+#entryCard .primary{width:100%;font-size:16px;padding:16px}
+#entryCard small{text-align:center;margin:15px 0 0}
+#seal{width:52px;height:52px;background:#d7f5ab;border-radius:50%;display:grid;place-items:center}
+#seal svg{width:30px;height:30px}
+#entryCard:before{content:'';position:absolute;right:-54px;top:-82px;width:160px;height:160px;border-radius:50%;border:2px solid #dcf0df;box-shadow:0 0 0 11px white,0 0 0 13px #dcf0df,0 0 0 24px white,0 0 0 26px #dcf0df}
+#journey{height:300vh;position:relative}
+#stage{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;touch-action:pan-y}
+#stage h2{font-size:clamp(28px,3vw,48px);letter-spacing:-.05em;margin:10px 0}
+#dial{width:min(84%,46vh);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:#124b3c;position:relative;margin:26px 0;color:#fff;box-shadow:0 0 0 10px #d9ebd5}
+#track{position:absolute;inset:7%;border:1px dashed #95c498;border-radius:50%}
+#track:before{content:'';position:absolute;width:20px;height:20px;background:#dcfa82;left:50%;top:0;transform:translate(-50%,-50%);border-radius:50%}
+#fact{max-width:78%;font-size:16px;font-weight:700}
+#fact b{display:block;line-height:1;font-size:clamp(64px,11vh,130px);letter-spacing:-.08em;color:#dcfa82;margin-bottom:10px}
+#detailText{max-width:390px;min-height:54px;font-size:16px}
+#stage button{border-radius:50%;border:1px solid #aac6b8}
+#mini{display:none}
+@keyframes sweep{from{clip-path:circle(0% at 0 50%)}to{clip-path:circle(125% at 0 50%)}}
+@media(max-width:760px){
+#introNav{height:64px}#introNav small{font-size:9px;letter-spacing:1px}
+#introGrid{display:flex;flex-direction:column;gap:0}#story{display:contents}
+#introHero{min-height:auto;padding:20px 0 0;width:100%}#introHero h1{font-size:44px}#introHero p{font-size:14px}#introHero .art{max-height:145px;margin:0}
+#introHero button{display:none}#dock{order:1;width:100%;position:relative;top:0;margin:12px 0 24px}#entryCard{padding:22px}#entryCard h2{font-size:25px;margin:0}#seal{display:none}#entryCard .tabs{margin:12px 0}
+#journey{order:2;width:100%;height:285vh}#mini{display:flex;margin:14px auto 0;color:#12634e}
+#dock.tiny #mini{position:fixed;right:10px;top:14px;margin:0;background:#007459;color:white;box-shadow:0 4px 15px #143c3420;border-radius:30px;padding:12px 16px}
+#dial{width:min(78vw,38vh)}
+}
+@media(prefers-reduced-motion:reduce){#welcome *{animation:none!important}}
+</style>
+<div id=introNav><div class="row logo">${icon('recycle')}Navachakra</div><small>Bengaluru · India</small></div>
+<div id=introGrid><div id=story><section id=introHero>
+<div class=cap>Community recycling</div>
+<h1>Waste less.<br><em>Grow together.</em></h1>
+<p>Find local buyers for your sorted waste, or team up with neighbours for a bigger pickup.</p>
+
+${btn(icon('arrow-down-circle')+' What we’ve built','jumpTo(0)')}
+</section>
+<section id=journey><div id=stage>
+<div class=cap>Navachakra · Demo milestones</div><h2>What we’ve built</h2>
+<div id=dial><div id=track></div><div id=fact></div></div>
+<p id=detailText></p><div class=row>${btn(icon('arrow-left'),'jumpTo(step-1)')}<strong id=counter></strong>${btn(icon('arrow-right'),'jumpTo(step+1)')}</div>
+<small>Scroll or swipe to explore</small></div></section></div>
+<aside id=dock><div id=entryCard><div id=seal>${icon('sprout')}</div><h2>Welcome back</h2><p>Sign in with a demo profile.</p>
+<div class=tabs>${btn(icon('home')+' Seller','pickRole(false)')+btn(icon('truck')+' Buyer','pickRole(true)')}</div>
+<label for=profile>Choose a profile</label><select id=profile></select>
+${btn('Continue '+icon('arrow-right'),'enterDemo()','primary')}
+<small>Demo only · Activity stays in this browser</small></div>
+${btn('Explore milestones ↓','miniAction()','',)}</aside></div>`
+const dockEl=$('dock'),miniEl=dockEl.lastElementChild
+miniEl.id='mini'
+const milestones=[['6','waste categories','From food scraps to electronics, each category has its own collection guidance.'],['3','ways to collect','Sell materials, request free pickup or pay for disposal, depending on the item.'],['2+','households per pool','Neighbours can combine compatible listings to reach a buyer’s minimum pickup weight.'],['1','shared agreement','Every household can review its share and approve the negotiated pickup terms.']]
+let step=-1,asBuyer=false,startX=0
+const motion=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'
+function jumpTo(j){let y=$('journey');scrollTo({top:y.getBoundingClientRect().top+scrollY+(y.offsetHeight-$('stage').offsetHeight)*Math.max(0,Math.min(j,3))/3,behavior:motion()})}
+function miniAction(){if(dockEl.classList.contains('tiny'))dockEl.scrollIntoView({block:'center',behavior:motion()});else jumpTo(0)}
+function updateIntro(){
+ if(welcome.hidden)return
+ let y=$('journey'),t=y.getBoundingClientRect().top,p=Math.min(1,Math.max(0,-t/(y.offsetHeight-$('stage').offsetHeight))),j=Math.round(p*3),mobile=innerWidth<=760
+ dockEl.style.transform=mobile?'none':'scale('+(1-.22*Math.min(1,scrollY/innerHeight))+')'
+ let tiny=mobile&&$('entryCard').getBoundingClientRect().bottom<45
+ dockEl.classList.toggle('tiny',tiny)
+ miniEl.textContent=tiny?'Sign in ↗':'Explore milestones ↓'
+ $('track').style.transform='rotate('+(motion()==='auto'?j*90:p*320)+'deg)'
+ if(j===step)return
+ step=j
+ let [n,h,desc]=milestones[j]
+ $('fact').innerHTML='<b>'+n+'</b>'+h
+ $('detailText').textContent=desc
+ $('counter').textContent=(j+1)+' / 4'
+ if(motion()==='smooth')$('dial').animate([{clipPath:'circle(0% at 12% 70%)'},{clipPath:'circle(120% at 12% 70%)'}],{duration:490,easing:'ease-out'})
+ if(motion()==='smooth')$('fact').animate([{transform:'translateX(-18px) rotate(-10deg)',opacity:0},{transform:'none',opacity:1}],{duration:380})
+}
+$('stage').addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true})
+$('stage').addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>65)jumpTo(step+(dx<0?1:-1))})
+function pickRole(b){asBuyer=b;dockEl.querySelectorAll('.tabs button').forEach((x,j)=>x.classList.toggle('on',j===+b));$('profile').innerHTML=(b?firms:names).map((x,i)=>'<option value="'+i+'">'+x+'</option>').join('');$('profile').value=b?d.b:d.s}
+function enterDemo(){d[asBuyer?'b':'s']=val('profile');welcome.hidden=true;document.body.classList.remove('welcoming');scrollTo(0,0);switchRole(asBuyer)}
+function signOut(){modal.close();welcome.hidden=false;document.body.classList.add('welcoming');scrollTo(0,0);pickRole(buyer);updateIntro()}
+addEventListener('scroll',updateIntro,{passive:true});addEventListener('resize',updateIntro)
+signOut()
+
+render();setInterval(()=>{if(tick()){modal.close();render()}else if(!modal.open)render()},30000)
+</script><style>
+body,body.welcoming{background:#073b30;--g:#00634c;--line:#d0ded8}
+body.welcoming{padding-bottom:72px}
+#welcome{background:transparent;color:white}
+#introNav small,#introNav .logo svg,#welcome .cap,#introHero em{color:#a3f7cd}
+#introHero p,#introHero button,#detailText,#stage small,#dock #mini{color:white}
+#introHero button:hover,#stage button:hover,#dock #mini:hover{background:#034b3c;color:white}
+#entryCard{color:#102f27;box-shadow:0 22px 60px #001e1940}
+#stage{padding-bottom:62px}
+#stage button{background:#063e34;color:white}
+p,small,.dim,nav button,.tabs button,.filters button{color:#435951}
+input,select,.outline{border-color:#819e93}
+.hero{background:linear-gradient(105deg,#002e25ba,transparent);color:white}
+.hero p,.hero .eyebrow{color:#f2fff8}
+.hero .primary{background:#a3f7cd;color:#05392c}
+.hero .primary:hover{background:white}
+footer{color:#fff;--g:#acffda}
+footer button:hover{background:#00382e}
+@media(max-width:650px){.hero{padding-bottom:21px}}
+waste-photos{display:block;height:0}
+waste-photos .scene{position:fixed;inset:0;overflow:hidden;z-index:-1;pointer-events:none}
+waste-photos .scene:after{content:'';position:absolute;inset:0;background:linear-gradient(95deg,rgba(0,30,25,.88),rgba(0,39,30,.72) 48%,rgba(0,32,26,.42)),linear-gradient(0deg,#001e19aa,transparent 30%,transparent 75%,#001e1988)}
+@media(max-width:760px){waste-photos .scene:after{background:#002d24bf}}
+waste-photos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:wallpaperZoom 8.3s linear both}
+waste-photos img+img{animation:wallpaperZoom 8.3s linear both,wallpaperFade 1.2s ease-in-out both}
+waste-photos .scene img{animation-play-state:var(--motion,running)}
+@keyframes wallpaperFade{from{opacity:0}to{opacity:1}}
+@keyframes wallpaperZoom{from{transform:scale(1)}to{transform:scale(1.045)}}
+waste-photos .controls{position:fixed;z-index:6;bottom:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;padding:5px 8px;border-radius:30px;border:1px solid #ffffff52;background:#042f28f5;box-shadow:0 4px 18px #001e1940}
+body:not(.welcoming) waste-photos{height:auto;padding:0 0 20px}
+body:not(.welcoming) waste-photos .controls{position:relative;inset:auto;transform:none;width:fit-content;margin:auto}
+waste-photos button{width:34px;height:34px;padding:0;color:white;border-radius:50%;font:22px Arial}
+waste-photos button:hover{background:#00765b;color:white}
+waste-photos button.dot{width:22px}
+waste-photos .dot:before{content:'';width:7px;height:7px;border-radius:6px;background:#ffffffbd}
+waste-photos .dot[aria-current=true]:before{width:17px;background:#88f2bd}
+waste-photos button.play{font-size:13px;margin-left:6px}
+waste-photos button:focus-visible{outline:2px solid white}
+@media(prefers-reduced-motion:reduce){waste-photos .scene img{animation:none}}
+</style>
+<script>
+{
+ const sources=PHOTODATA
+ const slides=[
+  [36006043,'Separate collection bins beside a park path'],
+  [31416063,'Adding kitchen scraps to a compost bin'],
+  [8287258,'Sorting glass bottles for recycling'],
+  [27312905,'Plastic collected at a recycling centre'],
+  [37112144,'Returning a bottle at an automated recycling machine'],
+  [9508986,'Bales of recovered paper ready for processing'],
+  [31945005,'Disassembled circuit boards for electronic waste recovery'],
+  [36397854,'Industrial crane recovering scrap metal']
+ ]
+ const intervalMs=7000
+
+ customElements.define('waste-photos',class extends HTMLElement{
+  connectedCallback(){
+   clearInterval(this.timer)
+   const state={index:0,paused:false}
+   this.setAttribute('role','region')
+   this.setAttribute('aria-label','Waste management photos')
+   this.innerHTML='<div class="scene" aria-hidden="true"></div><div class="controls"><button type="button" aria-label="Previous photo">‹</button>'+
+    slides.map(([,alt])=>'<button type="button" class="dot" aria-label="'+alt+'"></button>').join('')+
+    '<button type="button" aria-label="Next photo">›</button><button type="button" class="play"></button></div>'
+   const buttons=this.querySelectorAll('button'),play=this.querySelector('.play')
+   const update=()=>{
+    play.textContent=state.paused?'▶':'Ⅱ'
+    play.setAttribute('aria-label',state.paused?'Play slideshow':'Pause slideshow')
+   }
+   const scene=this.querySelector('.scene')
+   const prepare=i=>{
+    const [id,alt]=slides[i]
+    const img=new Image()
+    img.alt=alt
+    img.src=sources[id]
+    return img
+   }
+   let next=prepare(0),pending
+   const show=i=>{
+    const index=(i+slides.length)%slides.length
+    state.index=index
+    const img=pending=next.alt===slides[index][1]?next:prepare(index)
+    img.decode().then(()=>{
+     if(pending!==img||!scene.isConnected)return
+     // Keep an opaque layer underneath until the incoming photo finishes fading.
+     while(scene.childElementCount>1)scene.firstElementChild.remove()
+     scene.append(img)
+     slides.forEach((_,j)=>buttons[j+1].setAttribute('aria-current',String(j===index)))
+     next=prepare((index+1)%slides.length)
+    }).catch(()=>{/* Keep the current wallpaper if decoding fails. */})
+   }
+   const start=()=>{
+    clearInterval(this.timer)
+    if(!state.paused)this.timer=setInterval(()=>show(state.index+1),intervalMs)
+   }
+   buttons[0].onclick=()=>show(state.index-1)
+   slides.forEach((_,i)=>buttons[i+1].onclick=()=>show(i))
+   buttons[slides.length+1].onclick=()=>show(state.index+1)
+   play.onclick=()=>{
+    state.paused=!state.paused
+    scene.style.setProperty('--motion',state.paused?'paused':'running')
+    update()
+    start()
+   }
+   update()
+   show(0)
+   start()
+  }
+  disconnectedCallback(){clearInterval(this.timer)}
+ })
+}
+</script>
+</html>
